@@ -1,0 +1,11 @@
+,"CNN (Medium, more convs) | Original","CNN (Medium, more convs) | Original, 30 epochs","CNN (Medium, more convs) | Improved v1","CNN (Medium, more convs) | Improved v2","Conv & KAN (Medium, gs=10) | Original","Conv & KAN (Medium, gs=10) | Original, 30 epochs","Conv & KAN (Medium, gs=10) | Improved v1","Conv & KAN (Medium, gs=10) | Improved v2"
+T-shirt/top,83.8,85.57,85.6,89.63,82.07,82.03,83.17,86.37
+Trouser,97.53,97.53,97.27,98.9,96.77,96.63,97.2,98.8
+Pullover,81.8,87.1,84.63,91.2,81.9,82.43,82.1,89.0
+Dress,87.9,89.17,91.63,94.57,88.03,87.93,88.63,90.77
+Coat,88.97,84.53,86.5,92.83,79.63,79.17,81.03,90.83
+Sandal,97.47,96.63,96.77,98.37,95.43,96.2,96.1,99.17
+Shirt,65.43,64.0,61.27,82.1,62.9,63.17,63.37,82.67
+Sneaker,96.8,94.43,96.23,97.9,95.4,95.3,95.87,98.4
+Bag,96.73,96.9,97.47,99.4,96.43,96.6,96.73,99.23
+Ankle boot,94.27,96.47,95.83,96.87,95.8,95.7,95.07,94.73

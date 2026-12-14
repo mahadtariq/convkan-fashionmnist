@@ -1,0 +1,50 @@
+[
+ {
+  "key": "cnn",
+  "version": "Original",
+  "variant": "base",
+  "inference_s_per_10k": 0.9811028999974951,
+  "inference_ms_per_image": 0.09811028999974951,
+  "cpu_train_s_per_epoch": 12.709899399196729
+ },
+ {
+  "key": "cnn",
+  "version": "Improved v1",
+  "variant": "v1",
+  "inference_s_per_10k": 1.1809730000095442,
+  "inference_ms_per_image": 0.11809730000095442,
+  "cpu_train_s_per_epoch": 16.51582460012287
+ },
+ {
+  "key": "cnn",
+  "version": "Improved v2",
+  "variant": "v1_deep_aug2_flip_er_ep60",
+  "inference_s_per_10k": 15.903094300068915,
+  "inference_ms_per_image": 1.5903094300068914,
+  "cpu_train_s_per_epoch": 236.59275530069135
+ },
+ {
+  "key": "kan",
+  "version": "Original",
+  "variant": "base",
+  "inference_s_per_10k": 1.9632469000061974,
+  "inference_ms_per_image": 0.19632469000061975,
+  "cpu_train_s_per_epoch": 24.613294200156815
+ },
+ {
+  "key": "kan",
+  "version": "Improved v1",
+  "variant": "v1",
+  "inference_s_per_10k": 1.9226293000392616,
+  "inference_ms_per_image": 0.19226293000392616,
+  "cpu_train_s_per_epoch": 23.79653210064862
+ },
+ {
+  "key": "kan",
+  "version": "Improved v2",
+  "variant": "v1_deep_aug2_flip_er_ep60",
+  "inference_s_per_10k": 17.537688700016588,
+  "inference_ms_per_image": 1.7537688700016587,
+  "cpu_train_s_per_epoch": 244.28506520052906
+ }
+]

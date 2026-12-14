@@ -1,0 +1,25 @@
+Model,Version,Seed,Acc,F1,Last,BestEpoch
+"CNN (Medium, more convs)",Original,0,89.34,89.32435709388358,88.91,17
+"CNN (Medium, more convs)",Original,1,88.78,88.71354183416145,88.96,19
+"CNN (Medium, more convs)",Original,2,89.09,89.12059602322671,89.5,18
+"CNN (Medium, more convs)","Original, 30 epochs",0,89.41,89.39866685067355,89.55,24
+"CNN (Medium, more convs)","Original, 30 epochs",1,89.14,89.01092688389318,89.08,29
+"CNN (Medium, more convs)","Original, 30 epochs",2,89.14999999999999,89.06389916277743,89.18,28
+"CNN (Medium, more convs)",Improved v1,0,89.83,89.75591244429818,89.82,27
+"CNN (Medium, more convs)",Improved v1,1,88.85,88.54155829285408,89.35,12
+"CNN (Medium, more convs)",Improved v1,2,89.28,89.18872215638977,89.18,26
+"CNN (Medium, more convs)",Improved v2,0,94.08,94.08194318101846,94.25,49
+"CNN (Medium, more convs)",Improved v2,1,94.06,94.0424539372159,94.44,33
+"CNN (Medium, more convs)",Improved v2,2,94.39,94.39221553860138,94.46,43
+"Conv & KAN (Medium, gs=10)",Original,0,88.08,87.93809382111463,87.99,9
+"Conv & KAN (Medium, gs=10)",Original,1,86.9,87.04986013829729,86.9,13
+"Conv & KAN (Medium, gs=10)",Original,2,87.33,87.25041699470792,87.11,12
+"Conv & KAN (Medium, gs=10)","Original, 30 epochs",0,88.13,87.98226227606399,86.92,9
+"Conv & KAN (Medium, gs=10)","Original, 30 epochs",1,86.9,87.04986013829729,86.2,13
+"Conv & KAN (Medium, gs=10)","Original, 30 epochs",2,87.52,87.43847232701481,86.91,15
+"Conv & KAN (Medium, gs=10)",Improved v1,0,87.99,88.02236333565669,88.27000000000001,11
+"Conv & KAN (Medium, gs=10)",Improved v1,1,87.71,87.69667630745668,87.64,9
+"Conv & KAN (Medium, gs=10)",Improved v1,2,88.08,87.99188228873184,87.88,9
+"Conv & KAN (Medium, gs=10)",Improved v2,0,92.75,92.83098474503753,92.67,30
+"Conv & KAN (Medium, gs=10)",Improved v2,1,93.0,93.08303353060529,93.01,59
+"Conv & KAN (Medium, gs=10)",Improved v2,2,93.24,93.23136420619633,93.30000000000001,52

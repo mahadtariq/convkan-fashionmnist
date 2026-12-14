@@ -1,0 +1,15 @@
+=== base kan seed=1 lr=0.001 wd=0.0 bs=128 epochs=13 {'arch': '', 'epochs': None, 'cosine': False, 'lr_mult': 1, 'aug': 0, 'flip': False, 'erase': 0.0, 'ls': 0.0} device=cpu
+ep  1 loss 0.8718 val 81.38 test 80.97 (75.8s)
+ep  2 loss 0.4688 val 84.30 test 83.76 (67.6s)
+ep  3 loss 0.4036 val 85.78 test 85.24 (194.8s)
+ep  4 loss 0.3681 val 86.92 test 85.88 (121.9s)
+ep  5 loss 0.3450 val 87.26 test 86.33 (91.2s)
+ep  6 loss 0.3253 val 87.64 test 86.57 (121.7s)
+ep  7 loss 0.3108 val 87.80 test 86.82 (129.9s)
+ep  8 loss 0.2991 val 87.94 test 86.82 (168.7s)
+ep  9 loss 0.2872 val 88.00 test 86.93 (140.3s)
+ep 10 loss 0.2771 val 87.88 test 87.07 (165.7s)
+ep 11 loss 0.2668 val 87.94 test 87.01 (70.6s)
+ep 12 loss 0.2588 val 87.50 test 86.67 (113.9s)
+ep 13 loss 0.2514 val 88.26 test 86.90 (114.0s)
+DONE base_kan_seed1: params=38010 val=88.26 test@bestval=86.90 (ep 13) last=86.90 train 26.3 min

@@ -1,0 +1,11 @@
+Model,Comparison,Mean_diff,Wins,p_paired
+"CNN (Medium, more convs)",Improved v2 vs Original,5.106666666666665,3/3,0.0012876531026358188
+"CNN (Medium, more convs)",Improved v2 vs Improved v1,4.856666666666669,3/3,0.003913130361489376
+"CNN (Medium, more convs)",Improved v1 vs Original,0.24999999999999525,3/3,0.18328559951900408
+"CNN (Medium, more convs)","Improved v1 vs Original, 30 epochs",0.08666666666666838,2/3,0.7149903976286331
+"CNN (Medium, more convs)","Original, 30 epochs vs Original",0.1633333333333269,3/3,0.23873017905293006
+"Conv & KAN (Medium, gs=10)",Improved v2 vs Original,5.559999999999998,3/3,0.006440315829532042
+"Conv & KAN (Medium, gs=10)",Improved v2 vs Improved v1,5.070000000000003,3/3,0.0009879691622656187
+"Conv & KAN (Medium, gs=10)",Improved v1 vs Original,0.4899999999999949,2/3,0.2337199396833866
+"Conv & KAN (Medium, gs=10)","Improved v1 vs Original, 30 epochs",0.4099999999999966,2/3,0.2860291520110748
+"Conv & KAN (Medium, gs=10)","Original, 30 epochs vs Original",0.0799999999999983,2/3,0.2947274807389245

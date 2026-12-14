@@ -1,0 +1,15 @@
+=== base kan seed=0 lr=0.001 wd=0.0 bs=128 epochs=13 {'arch': '', 'epochs': None, 'cosine': False, 'lr_mult': 1, 'aug': 0, 'flip': False, 'erase': 0.0, 'ls': 0.0} device=cuda
+ep  1 loss 0.7545 val 83.36 test 82.68 (58.7s)
+ep  2 loss 0.4237 val 85.84 test 85.54 (28.8s)
+ep  3 loss 0.3741 val 86.76 test 86.18 (28.8s)
+ep  4 loss 0.3460 val 87.78 test 86.98 (29.0s)
+ep  5 loss 0.3260 val 88.00 test 87.03 (29.1s)
+ep  6 loss 0.3103 val 88.24 test 87.16 (29.1s)
+ep  7 loss 0.2961 val 87.86 test 87.20 (29.0s)
+ep  8 loss 0.2849 val 88.26 test 87.36 (25.6s)
+ep  9 loss 0.2729 val 89.08 test 88.08 (19.6s)
+ep 10 loss 0.2633 val 88.70 test 87.87 (27.5s)
+ep 11 loss 0.2556 val 88.68 test 87.93 (27.7s)
+ep 12 loss 0.2489 val 88.58 test 87.76 (44.3s)
+ep 13 loss 0.2403 val 88.58 test 87.99 (27.4s)
+DONE base_kan_seed0: params=38010 val=89.08 test@bestval=88.08 (ep 9) last=87.99 train 6.7 min
